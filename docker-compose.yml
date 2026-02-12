@@ -1,0 +1,104 @@
+services:
+  vllm-primary:
+    image: nvcr.io/nvidia/vllm:25.11-py3
+    container_name: vllm-primary
+    ipc: host
+    ports:
+      - "8001:8001"
+    env_file:
+      - config/vllm-primary.env
+    environment:
+      - HF_HOME=/root/.cache/huggingface
+      - VLLM_ATTENTION_BACKEND=TORCH_SDPA
+    volumes:
+      - /home/aaron/.cache/huggingface:/root/.cache/huggingface
+      - ./scripts/healthcheck.sh:/healthcheck.sh:ro
+    command: >
+      vllm serve openai/gpt-oss-120b
+      --served-model-name gpt-oss-120b
+      --port 8001
+      --quantization mxfp4
+      --gpu-memory-utilization 0.62
+      --max-model-len 8192
+      --max-num-seqs 4
+      --enable-prefix-caching
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "bash", "/healthcheck.sh", "8001"]
+      interval: 15s
+      timeout: 5s
+      retries: 80
+      start_period: 120s
+    restart: unless-stopped
+    networks:
+      - hybrid-net
+
+  vllm-subagent:
+    image: nvcr.io/nvidia/vllm:25.11-py3
+    container_name: vllm-subagent
+    ipc: host
+    ports:
+      - "8002:8002"
+    env_file:
+      - config/vllm-subagent.env
+    environment:
+      - HF_HOME=/root/.cache/huggingface
+      - VLLM_ATTENTION_BACKEND=TORCH_SDPA
+    volumes:
+      - /home/aaron/.cache/huggingface:/root/.cache/huggingface
+      - ./scripts/healthcheck.sh:/healthcheck.sh:ro
+    command: >
+      vllm serve openai/gpt-oss-20b
+      --served-model-name gpt-oss-20b
+      --port 8002
+      --quantization mxfp4
+      --gpu-memory-utilization 0.25
+      --max-model-len 4096
+      --max-num-seqs 8
+      --enable-prefix-caching
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    depends_on:
+      vllm-primary:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "bash", "/healthcheck.sh", "8002"]
+      interval: 15s
+      timeout: 5s
+      retries: 40
+      start_period: 60s
+    restart: unless-stopped
+    networks:
+      - hybrid-net
+
+  orchestrator:
+    build:
+      context: ./orchestrator
+    container_name: orchestrator
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    depends_on:
+      vllm-primary:
+        condition: service_healthy
+      vllm-subagent:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - hybrid-net
+
+networks:
+  hybrid-net:
+    driver: bridge

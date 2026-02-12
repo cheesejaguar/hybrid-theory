@@ -1,0 +1,312 @@
+[
+  {
+    "prompt": "What is the capital of France?",
+    "hybrid_median": 5.856,
+    "bypass_median": 1.023,
+    "overhead": 4.833,
+    "hybrid_times": [
+      6.201,
+      5.856,
+      5.085
+    ],
+    "bypass_times": [
+      1.136,
+      1.016,
+      1.023
+    ],
+    "hybrid_usage": {
+      "prompt_tokens": 233,
+      "completion_tokens": 49,
+      "total_tokens": 282
+    },
+    "bypass_usage": {
+      "prompt_tokens": 76,
+      "completion_tokens": 32,
+      "total_tokens": 108
+    },
+    "hybrid_timing": {
+      "decompose": 2.741,
+      "investigate": 0.821,
+      "synthesize": 1.521
+    }
+  },
+  {
+    "prompt": "Translate 'hello world' to Japanese.",
+    "hybrid_median": 10.832,
+    "bypass_median": 3.22,
+    "overhead": 7.612,
+    "hybrid_times": [
+      10.832,
+      18.469,
+      8.461
+    ],
+    "bypass_times": [
+      3.581,
+      3.098,
+      3.22
+    ],
+    "hybrid_usage": {
+      "prompt_tokens": 258,
+      "completion_tokens": 127,
+      "total_tokens": 385
+    },
+    "bypass_usage": {
+      "prompt_tokens": 77,
+      "completion_tokens": 103,
+      "total_tokens": 180
+    },
+    "hybrid_timing": {
+      "decompose": 2.71,
+      "investigate": 1.744,
+      "synthesize": 4.005
+    }
+  },
+  {
+    "prompt": "What is 127 \u00d7 43?",
+    "hybrid_median": 11.672,
+    "bypass_median": 2.159,
+    "overhead": 9.513,
+    "hybrid_times": [
+      11.998,
+      10.975,
+      11.672
+    ],
+    "bypass_times": [
+      2.168,
+      2.159,
+      2.157
+    ],
+    "hybrid_usage": {
+      "prompt_tokens": 256,
+      "completion_tokens": 144,
+      "total_tokens": 400
+    },
+    "bypass_usage": {
+      "prompt_tokens": 77,
+      "completion_tokens": 71,
+      "total_tokens": 148
+    },
+    "hybrid_timing": {
+      "decompose": 5.28,
+      "investigate": 2.059,
+      "synthesize": 4.332
+    }
+  },
+  {
+    "prompt": "Explain how HTTPS works.",
+    "hybrid_median": 136.608,
+    "bypass_median": 75.693,
+    "overhead": 60.915,
+    "hybrid_times": [
+      136.608,
+      131.792,
+      138.542
+    ],
+    "bypass_times": [
+      70.596,
+      75.693,
+      82.699
+    ],
+    "hybrid_usage": {
+      "prompt_tokens": 441,
+      "completion_tokens": 3226,
+      "total_tokens": 3667
+    },
+    "bypass_usage": {
+      "prompt_tokens": 74,
+      "completion_tokens": 2754,
+      "total_tokens": 2828
+    },
+    "hybrid_timing": {
+      "decompose": 10.743,
+      "investigate": 30.004,
+      "synthesize": 97.793
+    }
+  },
+  {
+    "prompt": "What are the pros and cons of microservices?",
+    "hybrid_median": 97.463,
+    "bypass_median": 60.064,
+    "overhead": 37.399,
+    "hybrid_times": [
+      97.463,
+      121.847,
+      76.876
+    ],
+    "bypass_times": [
+      54.724,
+      60.064,
+      65.929
+    ],
+    "hybrid_usage": {
+      "prompt_tokens": 2222,
+      "completion_tokens": 1556,
+      "total_tokens": 3778
+    },
+    "bypass_usage": {
+      "prompt_tokens": 79,
+      "completion_tokens": 2203,
+      "total_tokens": 2282
+    },
+    "hybrid_timing": {
+      "decompose": 8.393,
+      "investigate": 20.147,
+      "synthesize": 48.334
+    }
+  },
+  {
+    "prompt": "Summarize the plot of Hamlet.",
+    "hybrid_median": 37.867,
+    "bypass_median": 20.35,
+    "overhead": 17.517,
+    "hybrid_times": [
+      54.912,
+      37.867,
+      37.348
+    ],
+    "bypass_times": [
+      21.663,
+      20.35,
+      17.847
+    ],
+    "hybrid_usage": {
+      "prompt_tokens": 896,
+      "completion_tokens": 607,
+      "total_tokens": 1503
+    },
+    "bypass_usage": {
+      "prompt_tokens": 77,
+      "completion_tokens": 597,
+      "total_tokens": 674
+    },
+    "hybrid_timing": {
+      "decompose": 2.796,
+      "investigate": 15.914,
+      "synthesize": 18.636
+    }
+  },
+  {
+    "prompt": "Compare and contrast SQL and NoSQL databases across consistency, scalability, qu",
+    "hybrid_median": 136.852,
+    "bypass_median": 75.128,
+    "overhead": 61.724,
+    "hybrid_times": [
+      140.915,
+      136.852,
+      117.409
+    ],
+    "bypass_times": [
+      77.162,
+      75.128,
+      62.519
+    ],
+    "hybrid_usage": {
+      "prompt_tokens": 1156,
+      "completion_tokens": 2450,
+      "total_tokens": 3606
+    },
+    "bypass_usage": {
+      "prompt_tokens": 89,
+      "completion_tokens": 2093,
+      "total_tokens": 2182
+    },
+    "hybrid_timing": {
+      "decompose": 12.661,
+      "investigate": 30.003,
+      "synthesize": 74.743
+    }
+  },
+  {
+    "prompt": "Analyze the economic, environmental, and social trade-offs of nuclear energy ver",
+    "hybrid_median": 143.533,
+    "bypass_median": 119.843,
+    "overhead": 23.69,
+    "hybrid_times": [
+      148.554,
+      143.533,
+      125.886
+    ],
+    "bypass_times": [
+      119.843,
+      117.133,
+      123.334
+    ],
+    "hybrid_usage": {
+      "prompt_tokens": 411,
+      "completion_tokens": 2852,
+      "total_tokens": 3263
+    },
+    "bypass_usage": {
+      "prompt_tokens": 86,
+      "completion_tokens": 4049,
+      "total_tokens": 4135
+    },
+    "hybrid_timing": {
+      "decompose": 9.825,
+      "investigate": 30.001,
+      "synthesize": 86.058
+    }
+  },
+  {
+    "prompt": "Evaluate the impact of social media on democracy, mental health, journalism, and",
+    "hybrid_median": 118.876,
+    "bypass_median": 83.318,
+    "overhead": 35.558,
+    "hybrid_times": [
+      121.567,
+      118.876,
+      117.972
+    ],
+    "bypass_times": [
+      83.318,
+      87.18,
+      79.574
+    ],
+    "hybrid_usage": {
+      "prompt_tokens": 382,
+      "completion_tokens": 2630,
+      "total_tokens": 3012
+    },
+    "bypass_usage": {
+      "prompt_tokens": 87,
+      "completion_tokens": 2644,
+      "total_tokens": 2731
+    },
+    "hybrid_timing": {
+      "decompose": 8.627,
+      "investigate": 30.003,
+      "synthesize": 79.34
+    }
+  },
+  {
+    "prompt": "Compare the philosophical frameworks of utilitarianism, deontology, and virtue e",
+    "hybrid_median": 111.121,
+    "bypass_median": 66.283,
+    "overhead": 44.838,
+    "hybrid_times": [
+      100.063,
+      111.121,
+      117.619
+    ],
+    "bypass_times": [
+      81.166,
+      66.283,
+      64.811
+    ],
+    "hybrid_usage": {
+      "prompt_tokens": 1715,
+      "completion_tokens": 2466,
+      "total_tokens": 4181
+    },
+    "bypass_usage": {
+      "prompt_tokens": 95,
+      "completion_tokens": 2148,
+      "total_tokens": 2243
+    },
+    "hybrid_timing": {
+      "decompose": 9.776,
+      "investigate": 30.002,
+      "synthesize": 77.839
+    }
+  }
+]

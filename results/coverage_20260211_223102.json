@@ -1,0 +1,183 @@
+[
+  {
+    "prompt": "Compare the causes, progression, economic impact, and lasting legacy of the French Revolution and the American Revolution.",
+    "hybrid": {
+      "wall_time": 144.335,
+      "usage": {
+        "prompt_tokens": 392,
+        "completion_tokens": 3245,
+        "total_tokens": 3637
+      },
+      "timing": {
+        "decompose": 12.71,
+        "investigate": 30.002,
+        "synthesize": 101.608
+      },
+      "scores": {
+        "Coverage": 5,
+        "Depth": 5,
+        "Accuracy": 5
+      },
+      "content_length": 14270
+    },
+    "bypass": {
+      "wall_time": 85.183,
+      "usage": {
+        "prompt_tokens": 90,
+        "completion_tokens": 2846,
+        "total_tokens": 2936
+      },
+      "timing": {
+        "bypass": 85.181
+      },
+      "scores": {
+        "Coverage": 4,
+        "Depth": 4,
+        "Accuracy": 4
+      },
+      "content_length": 12065
+    }
+  },
+  {
+    "prompt": "Analyze the environmental, economic, social, and political factors driving the global transition to renewable energy.",
+    "hybrid": {
+      "wall_time": 133.764,
+      "usage": {
+        "prompt_tokens": 401,
+        "completion_tokens": 3085,
+        "total_tokens": 3486
+      },
+      "timing": {
+        "decompose": 9.783,
+        "investigate": 30.002,
+        "synthesize": 93.975
+      },
+      "scores": {
+        "Coverage": 5,
+        "Depth": 5,
+        "Accuracy": 5
+      },
+      "content_length": 13184
+    },
+    "bypass": {
+      "wall_time": 109.444,
+      "usage": {
+        "prompt_tokens": 88,
+        "completion_tokens": 3623,
+        "total_tokens": 3711
+      },
+      "timing": {
+        "bypass": 109.442
+      },
+      "scores": {
+        "Coverage": 5,
+        "Depth": 4,
+        "Accuracy": 5
+      },
+      "content_length": 15678
+    }
+  },
+  {
+    "prompt": "Evaluate the advantages and disadvantages of remote work from the perspective of employees, employers, urban planning, and mental health.",
+    "hybrid": {
+      "wall_time": 109.607,
+      "usage": {
+        "prompt_tokens": 407,
+        "completion_tokens": 2340,
+        "total_tokens": 2747
+      },
+      "timing": {
+        "decompose": 9.245,
+        "investigate": 30.002,
+        "synthesize": 70.358
+      },
+      "scores": {
+        "Coverage": 5,
+        "Depth": 5,
+        "Accuracy": 5
+      },
+      "content_length": 11174
+    },
+    "bypass": {
+      "wall_time": 62.001,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 2072,
+        "total_tokens": 2164
+      },
+      "timing": {
+        "bypass": 62.0
+      },
+      "scores": {
+        "Coverage": 5,
+        "Depth": 5,
+        "Accuracy": 5
+      },
+      "content_length": 9516
+    }
+  },
+  {
+    "prompt": "Discuss how artificial intelligence is transforming healthcare, education, finance, and creative industries.",
+    "hybrid": {
+      "wall_time": 130.916,
+      "usage": {
+        "prompt_tokens": 391,
+        "completion_tokens": 2991,
+        "total_tokens": 3382
+      },
+      "timing": {
+        "decompose": 9.739,
+        "investigate": 30.003,
+        "synthesize": 91.172
+      },
+      "scores": {},
+      "content_length": 14267
+    },
+    "bypass": {
+      "wall_time": 124.093,
+      "usage": {
+        "prompt_tokens": 85,
+        "completion_tokens": 4096,
+        "total_tokens": 4181
+      },
+      "timing": {
+        "bypass": 124.091
+      },
+      "scores": {},
+      "content_length": 18240
+    },
+    "judge_error": null
+  },
+  {
+    "prompt": "Compare Python, Rust, and Go across performance, developer experience, ecosystem maturity, and ideal use cases.",
+    "hybrid": {
+      "wall_time": 157.036,
+      "usage": {
+        "prompt_tokens": 407,
+        "completion_tokens": 3882,
+        "total_tokens": 4289
+      },
+      "timing": {
+        "decompose": 9.463,
+        "investigate": 30.003,
+        "synthesize": 117.568
+      },
+      "scores": {},
+      "content_length": 15123
+    },
+    "bypass": {
+      "wall_time": 98.452,
+      "usage": {
+        "prompt_tokens": 90,
+        "completion_tokens": 3273,
+        "total_tokens": 3363
+      },
+      "timing": {
+        "bypass": 98.45
+      },
+      "scores": {},
+      "content_length": 12641
+    },
+    "judge_error": null
+  }
+]

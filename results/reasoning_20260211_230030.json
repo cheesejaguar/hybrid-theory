@@ -1,0 +1,197 @@
+[
+  {
+    "prompt": "A company has $10M to invest. Option A: expand into a new market with 30% growth potential but 40% failure risk. Option B: improve existing operations with guaranteed 15% efficiency gains. Option C: acquire a competitor at 2x revenue. Analyze each option and recommend the best strategy.",
+    "hybrid": {
+      "wall_time": 151.663,
+      "usage": {
+        "prompt_tokens": 528,
+        "completion_tokens": 3597,
+        "total_tokens": 4125
+      },
+      "timing": {
+        "decompose": 11.687,
+        "investigate": 30.003,
+        "synthesize": 109.97
+      },
+      "scores": {
+        "Logical Flow": 5,
+        "Completeness": 5,
+        "Nuance": 5
+      },
+      "content_length": 11944
+    },
+    "bypass": {
+      "wall_time": 124.365,
+      "usage": {
+        "prompt_tokens": 134,
+        "completion_tokens": 4096,
+        "total_tokens": 4230
+      },
+      "timing": {
+        "bypass": 124.363
+      },
+      "scores": {
+        "Logical Flow": 5,
+        "Completeness": 5,
+        "Nuance": 5
+      },
+      "content_length": 13920
+    }
+  },
+  {
+    "prompt": "If all countries simultaneously implemented a 4-day work week, trace the second and third-order economic effects over 1, 5, and 20 years.",
+    "hybrid": {
+      "wall_time": 161.552,
+      "usage": {
+        "prompt_tokens": 558,
+        "completion_tokens": 3679,
+        "total_tokens": 4237
+      },
+      "timing": {
+        "decompose": 19.773,
+        "investigate": 30.013,
+        "synthesize": 111.764
+      },
+      "scores": {
+        "Logical Flow": 5,
+        "Completeness": 4,
+        "Nuance": 4
+      },
+      "content_length": 15415
+    },
+    "bypass": {
+      "wall_time": 123.966,
+      "usage": {
+        "prompt_tokens": 101,
+        "completion_tokens": 4096,
+        "total_tokens": 4197
+      },
+      "timing": {
+        "bypass": 123.964
+      },
+      "scores": {
+        "Logical Flow": 5,
+        "Completeness": 5,
+        "Nuance": 5
+      },
+      "content_length": 15838
+    }
+  },
+  {
+    "prompt": "A city must choose between building a new highway or expanding public transit. The population is growing 3% annually, car ownership is declining among under-30s, and the city has a carbon-neutral goal by 2040. Build the case for the optimal choice.",
+    "hybrid": {
+      "wall_time": 145.494,
+      "usage": {
+        "prompt_tokens": 547,
+        "completion_tokens": 3137,
+        "total_tokens": 3684
+      },
+      "timing": {
+        "decompose": 19.836,
+        "investigate": 30.003,
+        "synthesize": 95.652
+      },
+      "scores": {
+        "Logical Flow": 5,
+        "Completeness": 5,
+        "Nuance": 5
+      },
+      "content_length": 10887
+    },
+    "bypass": {
+      "wall_time": 86.81,
+      "usage": {
+        "prompt_tokens": 123,
+        "completion_tokens": 2889,
+        "total_tokens": 3012
+      },
+      "timing": {
+        "bypass": 86.808
+      },
+      "scores": {
+        "Logical Flow": 4,
+        "Completeness": 4,
+        "Nuance": 4
+      },
+      "content_length": 10172
+    }
+  },
+  {
+    "prompt": "Explain why the Monty Hall problem answer is counterintuitive, then extend the logic to a version with 100 doors where 98 are revealed.",
+    "hybrid": {
+      "wall_time": 90.144,
+      "usage": {
+        "prompt_tokens": 1378,
+        "completion_tokens": 1725,
+        "total_tokens": 3103
+      },
+      "timing": {
+        "decompose": 7.31,
+        "investigate": 30.002,
+        "synthesize": 52.831
+      },
+      "scores": {
+        "Logical Flow": 5,
+        "Completeness": 5,
+        "Nuance": 4
+      },
+      "content_length": 5985
+    },
+    "bypass": {
+      "wall_time": 49.164,
+      "usage": {
+        "prompt_tokens": 99,
+        "completion_tokens": 1646,
+        "total_tokens": 1745
+      },
+      "timing": {
+        "bypass": 49.163
+      },
+      "scores": {
+        "Logical Flow": 5,
+        "Completeness": 5,
+        "Nuance": 4
+      },
+      "content_length": 6062
+    }
+  },
+  {
+    "prompt": "Design an argument for and against universal basic income, then identify the strongest rebuttal to each side and determine which position has more robust evidence.",
+    "hybrid": {
+      "wall_time": 138.558,
+      "usage": {
+        "prompt_tokens": 448,
+        "completion_tokens": 3146,
+        "total_tokens": 3594
+      },
+      "timing": {
+        "decompose": 13.284,
+        "investigate": 30.002,
+        "synthesize": 95.27
+      },
+      "scores": {
+        "Logical Flow": 5,
+        "Completeness": 5,
+        "Nuance": 5
+      },
+      "content_length": 12304
+    },
+    "bypass": {
+      "wall_time": 97.11,
+      "usage": {
+        "prompt_tokens": 97,
+        "completion_tokens": 3193,
+        "total_tokens": 3290
+      },
+      "timing": {
+        "bypass": 97.109
+      },
+      "scores": {
+        "Logical Flow": 4,
+        "Completeness": 5,
+        "Nuance": 4
+      },
+      "content_length": 12428
+    }
+  }
+]
