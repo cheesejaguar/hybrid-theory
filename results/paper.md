@@ -1,6 +1,6 @@
 # Hybrid Multi-Agent Reasoning: A Cooperative LLM Pipeline Architecture for Consumer-Grade GPU Hardware
 
-Aaron Stange
+Aaron Cohen
 
 **Abstract.** Large language models demonstrate remarkable capabilities across diverse tasks, yet deploying them on resource-constrained hardware demands careful orchestration to balance quality with latency. We present a hybrid multi-agent reasoning pipeline that coordinates two cooperating language models — a 120-billion-parameter primary reasoner and a 20-billion-parameter sub-agent — on a single NVIDIA DGX Spark system with 128 GiB of unified CPU–GPU memory. Our architecture classifies incoming queries by complexity, decomposes complex queries into independent sub-tasks, investigates them in parallel via the smaller model, and synthesizes coherent final responses through the larger model. Empirical evaluation across coverage, reasoning, and latency benchmarks using LLM-as-judge scoring shows that the hybrid pipeline achieves 5.00/5.00/5.00 mean scores on Coverage/Depth/Accuracy versus 4.67/4.33/4.67 for the single-model baseline, and 5.00/4.80/4.60 on Logical Flow/Completeness/Nuance versus 4.60/4.80/4.40 for the baseline. Simple queries bypass the pipeline with median latency of 2.1 seconds versus 9.5 seconds in hybrid mode. We demonstrate that multi-agent decomposition on consumer-grade hardware enables quality improvements on complex queries at an acceptable latency cost, and identify the complexity thresholds where the approach is most beneficial.
 
