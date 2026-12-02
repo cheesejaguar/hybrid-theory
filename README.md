@@ -85,6 +85,8 @@ docker compose up -d
 2. **vllm-subagent** (`:8002`) — Starts only after primary is healthy, uses remaining memory
 3. **orchestrator** (`:8000`) — Starts after both vLLM backends are healthy
 
+Compose binds the host ports to `127.0.0.1` for local benchmarking. For remote access, place the orchestrator behind an authenticated gateway and keep the inference backends on a private network. The pinned vLLM image selects its attention backend automatically.
+
 Sequential startup is critical: the 120b model must claim its 75 GiB allocation before the 20b model starts, as unified memory is shared. Both vLLM containers use `ipc: host` mode for CUDA IPC compatibility on the GB10 platform.
 
 ## IV. Experimental Setup

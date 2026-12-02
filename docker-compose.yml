@@ -1,15 +1,12 @@
 services:
   vllm-primary:
-    image: nvcr.io/nvidia/vllm:25.11-py3
+    image: nvcr.io/nvidia/vllm:26.11-py3@sha256:d773319054eae41f5eea626da6fd72bbdb747b39deaabcae36f62cae9453a0ae
     container_name: vllm-primary
     ipc: host
     ports:
-      - "8001:8001"
-    env_file:
-      - config/vllm-primary.env
+      - "127.0.0.1:8001:8001"
     environment:
       - HF_HOME=/root/.cache/huggingface
-      - VLLM_ATTENTION_BACKEND=TORCH_SDPA
     volumes:
       - /home/aaron/.cache/huggingface:/root/.cache/huggingface
       - ./scripts/healthcheck.sh:/healthcheck.sh:ro
@@ -40,16 +37,13 @@ services:
       - hybrid-net
 
   vllm-subagent:
-    image: nvcr.io/nvidia/vllm:25.11-py3
+    image: nvcr.io/nvidia/vllm:26.11-py3@sha256:d773319054eae41f5eea626da6fd72bbdb747b39deaabcae36f62cae9453a0ae
     container_name: vllm-subagent
     ipc: host
     ports:
-      - "8002:8002"
-    env_file:
-      - config/vllm-subagent.env
+      - "127.0.0.1:8002:8002"
     environment:
       - HF_HOME=/root/.cache/huggingface
-      - VLLM_ATTENTION_BACKEND=TORCH_SDPA
     volumes:
       - /home/aaron/.cache/huggingface:/root/.cache/huggingface
       - ./scripts/healthcheck.sh:/healthcheck.sh:ro
@@ -87,7 +81,7 @@ services:
       context: ./orchestrator
     container_name: orchestrator
     ports:
-      - "8000:8000"
+      - "127.0.0.1:8000:8000"
     env_file:
       - .env
     depends_on:
